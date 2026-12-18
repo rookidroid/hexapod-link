@@ -23,7 +23,7 @@
         "smoke": "node --experimental-strip-types tools/smoke_test.ts"
     },
     "devDependencies": {
-        "@biomejs/biome": "2.6.9",
+        "@biomejs/biome": "2.6.11",
         "@types/node": "26.6.11",
         "@types/react": "19.3.4",
         "@types/react-dom": "19.3.0",
